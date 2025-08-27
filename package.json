@@ -1,0 +1,14 @@
+{
+  "name": "beauty-ecommerce-app",
+  "version": "1.0.0",
+  "main": "GlowCartExpo/App.js",
+  "scripts": {
+    "start": "cd GlowCartExpo && npx expo start",
+    "android": "cd GlowCartExpo && npx expo start --android",
+    "ios": "cd GlowCartExpo && npx expo start --ios",
+    "web": "cd GlowCartExpo && npx expo start --web"
+  },
+  "dependencies": {
+    "expo": "~53.0.0"
+  }
+}
